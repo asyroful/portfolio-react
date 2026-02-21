@@ -1,0 +1,92 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "projects": "Proyek",
+    "techstack": "Tech Stack",
+    "philosophy": "Filosofi",
+    "contact": "Kontak"
+  },
+  "hero": {
+    "greeting": "Halo, saya Muhammad Asyroful 👋",
+    "title": "Menciptakan Pengalaman Web yang Scalable dengan Presisi & Performa",
+    "subtitle": "Frontend Engineer yang berorientasi Fullstack dengan pengalaman 3+ tahun mengkhususkan diri di React, Vue, dan TypeScript, dengan fondasi solid di Go untuk backend berkinerja tinggi.",
+    "cta1": "Lihat Proyek",
+    "cta2": "Hubungi saya"
+  },
+  "projects": {
+    "badge": "Proyek Unggulan",
+    "title": "Memberikan Dampak Melalui Kode",
+    "description": "Tiga proyek yang menampilkan keahlian saya dalam performa, keamanan, dan sistem real-time",
+    "project1": {
+      "title": "Enterprise MDM (Mobile Device Monitoring)",
+      "shortDesc": "Monitoring real-time ribuan perangkat dengan optimasi rendering advanced",
+      "description": "Sebuah enterprise yang berkembang pesat memerlukan solusi scalable untuk memonitor dan mengelola ribuan perangkat mobile di berbagai region dengan streaming data real-time.",
+      "task": "Membangun dashboard monitoring berperforma tinggi yang mampu menangani ribuan update perangkat concurrent tanpa lag UI atau memory overflow.",
+      "action": "Merancang aplikasi React.js dengan optimasi rendering advanced menggunakan virtualization, memoization, dan Chart.js untuk visualisasi data real-time. Implementasi state management yang efisien untuk menangani high-frequency data updates.",
+      "result": "Mencapai 60 FPS performance dengan bundle size minimal (~150KB gzipped). Sistem berhasil memonitor 5000+ perangkat di production dengan latency <100ms."
+    },
+    "project2": {
+      "title": "Secure Cashflow System",
+      "shortDesc": "Transaksi finansial aman dengan Role-Based Access Control (RBAC)",
+      "description": "Sebuah perusahaan fintech membutuhkan sistem pemrosesan pembayaran yang robust dengan granular access control, memastikan keamanan transaksi dan compliance dengan regulasi finansial.",
+      "task": "Mengembangkan sistem transaksi finansial full-stack dengan JWT-based authentication, RBAC, dan Clean Architecture principles.",
+      "action": "Membuat React frontend dengan secure form validation dan Golang backend menggunakan Clean Architecture principles, GORM untuk database operations, dan custom JWT middleware. Implementasi granular RBAC dengan permission-based UI rendering.",
+      "result": "Zero security vulnerabilities di penetration testing. Memproses 100K+ transactions bulanan dengan 99.99% uptime. Compliance certified untuk PCI DSS Level 1."
+    },
+    "project3": {
+      "title": "HR Apps PWA",
+      "shortDesc": "Progressive Web App dengan real-time notifications dan offline functionality",
+      "description": "Departemen HR yang terdistribusi membutuhkan platform yang accessible di berbagai devices dengan instant notifications untuk approvals dan decisions, berfungsi offline saat dibutuhkan.",
+      "task": "Membangun PWA dengan real-time notification system, offline access, dan real-time data synchronization di berbagai clients.",
+      "action": "Implementasi React PWA dengan Zustand untuk state management, Server-Sent Events (SSE) untuk admin notification feeds, dan WebSockets untuk real-time multi-user sync. Ditambahkan service workers untuk offline functionality.",
+      "result": "Mengurangi notification latency dari 30s menjadi <500ms. Mengaktifkan 500+ concurrent users. Offline mode menangani 48-hour sync backlog seamlessly."
+    }
+  },
+  "skills": {
+    "title": "Keahlian & Expertise",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "tools": "Tools"
+  },
+  "techstack": {
+    "heading": "Tech Stack &",
+    "subheading": "Keahlian",
+    "description": "Teknologi dan tools yang saya gunakan untuk membangun aplikasi yang scalable dan performant",
+    "frontend": "Frontend",
+    "languages": "Bahasa Pemrograman",
+    "stateAndData": "State & Real-time",
+    "backendAndTools": "Backend & Tools"
+  },
+  "philosophy": {
+    "title": "Filosofi Kerja",
+    "philosophy1": {
+      "title": "Performance First",
+      "description": "Setiap byte penting. Saya memprioritaskan bundle size kecil, rendering optimization, dan efficient data structures."
+    },
+    "philosophy2": {
+      "title": "Type Safety",
+      "description": "TypeScript bukan pilihan. Strong typing mencegah bugs di compile-time dan membuat code self-documenting."
+    },
+    "philosophy3": {
+      "title": "Real-time Ready",
+      "description": "Aplikasi modern memerlukan real-time capabilities. Saya menguasai WebSockets, SSE, dan persistent connection management."
+    }
+  },
+  "contact": {
+    "title": "Mari Bekerja Sama",
+    "subtitle": "Punya proyek dalam pikiran? Saya ingin mendengarnya. Kirim pesan dan saya akan merespon secepatnya.",
+    "button": "Hubungi saya",
+    "opportunities": {
+      "title": "Terbuka untuk Peluang Baru",
+      "description": "Saya aktif mencari peran yang menantang dan proyek menarik di mana saya dapat berkontribusi dengan keahlian frontend saya dan membantu membangun aplikasi yang scalable dan berkinerja tinggi. Saya passionate bekerja dengan tim yang menghargai kualitas kode, performa, dan inovasi.",
+      "skill1": "Frontend Engineering dengan React & TypeScript",
+      "skill2": "High-Performance Web Architecture",
+      "skill3": "Full-Stack Development & Real-time Systems",
+      "button": "Kirim Email"
+    }
+  },
+  "footer": {
+    "copyright": "© 2026 Muhammad Asyroful. Semua hak dilindungi.",
+    "followMe": "Ikuti saya"
+  }
+}

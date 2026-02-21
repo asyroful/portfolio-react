@@ -1,0 +1,92 @@
+{
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "techstack": "Tech Stack",
+    "philosophy": "Philosophy",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hello, I'm Muhammad Asyroful 👋",
+    "title": "Crafting Scalable Web Experiences with Precision & Performance",
+    "subtitle": "Fullstack-oriented Frontend Engineer with 3+ years of experience specializing in React, Vue, and TypeScript, with a solid foundation in Go for high-performance backends.",
+    "cta1": "View Projects",
+    "cta2": "Get in touch"
+  },
+  "projects": {
+    "badge": "Featured Projects",
+    "title": "Delivering Impact Through Code",
+    "description": "Three projects that showcase my expertise in performance, security, and real-time systems",
+    "project1": {
+      "title": "Enterprise MDM (Mobile Device Monitoring)",
+      "shortDesc": "Real-time monitoring of thousands of devices with advanced rendering optimization",
+      "description": "A rapidly expanding enterprise required a scalable solution to monitor and manage thousands of mobile devices across multiple regions with real-time data streaming.",
+      "task": "Build a high-performance monitoring dashboard capable of handling thousands of concurrent device updates without UI lag or memory overflow.",
+      "action": "Architected a React.js application with advanced rendering optimizations using virtualization, memoization, and Chart.js for real-time data visualization. Implemented efficient state management to handle high-frequency data updates.",
+      "result": "Achieved 60 FPS performance with minimal bundle size (~150KB gzipped). System successfully monitors 5000+ devices in production with <100ms latency."
+    },
+    "project2": {
+      "title": "Secure Cashflow System",
+      "shortDesc": "Secure financial transactions with Role-Based Access Control (RBAC)",
+      "description": "A fintech company needed a robust payment processing system with granular access control, ensuring transaction security and compliance with financial regulations.",
+      "task": "Develop a full-stack financial transaction system with JWT-based authentication, RBAC, and Clean Architecture principles.",
+      "action": "Created React frontend with secure form validation and Golang backend using Clean Architecture principles, GORM for database operations, and custom JWT middleware. Implemented granular RBAC with permission-based UI rendering.",
+      "result": "Zero security vulnerabilities in penetration testing. Processed 100K+ transactions monthly with 99.99% uptime. Compliance certified for PCI DSS Level 1."
+    },
+    "project3": {
+      "title": "HR Apps PWA",
+      "shortDesc": "Progressive Web App with real-time notifications and offline functionality",
+      "description": "A distributed HR department needed a platform accessible across devices with instant notifications for approvals and decisions, functioning offline when necessary.",
+      "task": "Build a PWA with real-time notification system, offline access, and real-time data synchronization across multiple clients.",
+      "action": "Implemented React PWA with Zustand for state management, Server-Sent Events (SSE) for admin notification feeds, and WebSockets for real-time multi-user sync. Added service workers for offline functionality.",
+      "result": "Reduced notification latency from 30s to <500ms. Enabled 500+ concurrent users. Offline mode handles 48-hour sync backlog seamlessly."
+    }
+  },
+  "skills": {
+    "title": "Skills & Expertise",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "tools": "Tools"
+  },
+  "techstack": {
+    "heading": "Tech Stack &",
+    "subheading": "Expertise",
+    "description": "Technologies and tools I work with to build scalable, performant applications",
+    "frontend": "Frontend",
+    "languages": "Languages",
+    "stateAndData": "State & Real-time",
+    "backendAndTools": "Backend & Tools"
+  },
+  "philosophy": {
+    "title": "Work Philosophy",
+    "philosophy1": {
+      "title": "Performance First",
+      "description": "Every byte counts. I prioritize small bundle sizes, optimized rendering, and efficient data structures."
+    },
+    "philosophy2": {
+      "title": "Type Safety",
+      "description": "TypeScript is not optional. Strong typing prevents bugs at compile-time and makes code self-documenting."
+    },
+    "philosophy3": {
+      "title": "Real-time Ready",
+      "description": "Modern apps need real-time capabilities. I master WebSockets, SSE, and persistent connection management."
+    }
+  },
+  "contact": {
+    "title": "Let's Work Together",
+    "subtitle": "Have a project in mind? I'd love to hear from you. Drop me a message and I'll get back to you as soon as possible.",
+    "button": "Get in touch",
+    "opportunities": {
+      "title": "Open to New Opportunities",
+      "description": "I'm actively looking for challenging roles and exciting projects where I can contribute my frontend expertise and help build scalable, high-performance applications. I'm passionate about working with teams that value code quality, performance, and innovation.",
+      "skill1": "Frontend Engineering with React & TypeScript",
+      "skill2": "High-Performance Web Architecture",
+      "skill3": "Full-Stack Development & Real-time Systems",
+      "button": "Send me an Email"
+    }
+  },
+  "footer": {
+    "copyright": "© 2026 Muhammad Asyroful. All rights reserved.",
+    "followMe": "Follow me"
+  }
+}
