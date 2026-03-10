@@ -43,7 +43,7 @@ export default function WorkPhilosophy() {
         animate={{ y: [0, 10, 0], opacity: [0.3, 0.6, 0.3] }}
         transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
       >
-        <div className="bg-gray-900/80 dark:bg-gray-950/90 backdrop-blur-md rounded-lg border border-gray-700/50 dark:border-gray-700/70 overflow-hidden shadow-2xl shadow-teal-500/10 w-72">
+        <div className="bg-gray-900/80 dark:bg-gray-950/90 rounded-lg border border-gray-700/50 dark:border-gray-700/70 overflow-hidden shadow-2xl shadow-teal-500/10 w-72">
           <div className="flex items-center gap-2 px-4 py-3 border-b border-gray-700/50 bg-gradient-to-r from-gray-800 to-gray-900">
             <div className="w-3 h-3 rounded-full bg-red-500"></div>
             <div className="w-3 h-3 rounded-full bg-yellow-500"></div>

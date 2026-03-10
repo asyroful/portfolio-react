@@ -17,10 +17,10 @@ export default function Contact() {
         transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
       >
         <div className="flex flex-col gap-2">
-          <div className="px-3 py-1 rounded-full bg-blue-500/20 border border-blue-400/50 backdrop-blur-sm">
+          <div className="px-3 py-1 rounded-full bg-blue-500/20 border border-blue-400/50">
             <span className="text-xs font-mono text-blue-400">Email Sync</span>
           </div>
-          <div className="px-3 py-1 rounded-full bg-cyan-500/20 border border-cyan-400/50 backdrop-blur-sm">
+          <div className="px-3 py-1 rounded-full bg-cyan-500/20 border border-cyan-400/50">
             <span className="text-xs font-mono text-cyan-400">API Ready</span>
           </div>
         </div>
@@ -93,7 +93,7 @@ export default function Contact() {
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
-            className="bg-white/80 dark:bg-gray-800/80 backdrop-blur-xl border border-gray-200/50 dark:border-gray-700/50 rounded-2xl transition-colors shadow-2xl shadow-gray-900/10 dark:shadow-black/30 overflow-hidden"
+            className="bg-white/80 dark:bg-gray-800/80 border border-gray-200/50 dark:border-gray-700/50 rounded-2xl transition-colors shadow-2xl shadow-gray-900/10 dark:shadow-black/30 overflow-hidden"
           >
             {/* Mac Window Controls */}
             <div className="flex items-center gap-2 px-4 py-3 border-b border-gray-200/50 dark:border-gray-700/50 bg-gray-50/50 dark:bg-gray-900/50">

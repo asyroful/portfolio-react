@@ -45,7 +45,7 @@ export default function Projects() {
         animate={{ y: [0, -10, 0], opacity: [0.3, 0.6, 0.3] }}
         transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
       >
-        <div className="bg-gray-900/80 dark:bg-gray-950/90 backdrop-blur-md rounded-lg border border-gray-700/50 dark:border-gray-700/70 overflow-hidden shadow-2xl shadow-blue-500/10 w-72">
+        <div className="bg-gray-900/80 dark:bg-gray-950/90 rounded-lg border border-gray-700/50 dark:border-gray-700/70 overflow-hidden shadow-2xl shadow-blue-500/10 w-72">
           <div className="flex items-center gap-2 px-4 py-3 border-b border-gray-700/50 bg-gradient-to-r from-gray-800 to-gray-900">
             <div className="w-3 h-3 rounded-full bg-red-500"></div>
             <div className="w-3 h-3 rounded-full bg-yellow-500"></div>
@@ -93,7 +93,7 @@ export default function Projects() {
             <motion.div
               key={project.id}
               variants={itemVariants}
-              className="group bg-white/80 dark:bg-gray-800/80 backdrop-blur-xl rounded-2xl border border-gray-200/50 dark:border-gray-700/50 hover:border-blue-500/50 dark:hover:border-cyan-500/50 transition-all overflow-hidden shadow-lg hover:shadow-2xl hover:shadow-blue-500/10 cursor-pointer"
+              className="group bg-white/80 dark:bg-gray-800/80 rounded-2xl border border-gray-200/50 dark:border-gray-700/50 hover:border-blue-500/50 dark:hover:border-cyan-500/50 transition-all overflow-hidden shadow-lg hover:shadow-2xl hover:shadow-blue-500/10 cursor-pointer"
               onClick={() => setSelectedProject(project)}
             >
               {/* Mac Window Controls */}
@@ -166,7 +166,7 @@ export default function Projects() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 flex items-center justify-center p-4"
+            className="fixed inset-0 bg-black/60 z-50 flex items-center justify-center p-4"
             onClick={() => setSelectedProject(null)}
           >
             <motion.div

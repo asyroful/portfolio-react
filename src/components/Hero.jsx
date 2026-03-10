@@ -55,7 +55,7 @@ export default function Hero() {
           {/* Content */}
           <div>
             <motion.div variants={itemVariants}>
-              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-blue-500/20 to-cyan-500/20 border border-blue-400/50 mb-4 backdrop-blur-sm">
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-blue-500/20 to-cyan-500/20 border border-blue-400/50 mb-4">
                 <span className="relative flex h-2 w-2">
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
                   <span className="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
@@ -79,7 +79,7 @@ export default function Hero() {
               {['React', 'Vue.js', 'Go', 'TypeScript', 'Tailwind', 'Node.js', 'PostgreSQL', 'Docker'].map((skill) => (
                 <span
                   key={skill}
-                  className="px-4 py-2 text-sm font-medium bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm border border-gray-200 dark:border-gray-700 rounded-lg text-gray-700 dark:text-gray-300 hover:border-blue-500 dark:hover:border-cyan-500 hover:scale-105 transition-all cursor-default"
+                  className="px-4 py-2 text-sm font-medium bg-white/80 dark:bg-gray-800/80 border border-gray-200 dark:border-gray-700 rounded-lg text-gray-700 dark:text-gray-300 hover:border-blue-500 dark:hover:border-cyan-500 hover:scale-105 transition-all cursor-default"
                 >
                   {skill}
                 </span>
@@ -93,7 +93,7 @@ export default function Hero() {
                 <span className="relative">{t('hero.cta1')}</span>
                 <ArrowRight size={20} className="relative group-hover:translate-x-1 transition-transform" />
               </a>
-              <a href="#contact" className="relative group border-2 border-gray-300 dark:border-gray-600 hover:border-blue-500 dark:hover:border-cyan-500 text-gray-900 dark:text-white px-8 py-4 rounded-xl font-semibold transition-all hover:bg-gradient-to-br hover:from-blue-500/10 hover:to-cyan-500/10 flex items-center gap-2 backdrop-blur-sm">
+              <a href="#contact" className="relative group border-2 border-gray-300 dark:border-gray-600 hover:border-blue-500 dark:hover:border-cyan-500 text-gray-900 dark:text-white px-8 py-4 rounded-xl font-semibold transition-all hover:bg-gradient-to-br hover:from-blue-500/10 hover:to-cyan-500/10 flex items-center gap-2">
                 <span className="relative">{t('hero.cta2')}</span>
               </a>
             </motion.div>
@@ -107,7 +107,7 @@ export default function Hero() {
                   href={social.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="p-3 rounded-xl bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm border border-gray-200 dark:border-gray-700 hover:border-blue-500 dark:hover:border-cyan-500 text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-cyan-400 transition-all hover:scale-110 hover:shadow-lg"
+                  className="p-3 rounded-xl bg-white/80 dark:bg-gray-800/80 border border-gray-200 dark:border-gray-700 hover:border-blue-500 dark:hover:border-cyan-500 text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-cyan-400 transition-all hover:scale-110 hover:shadow-lg"
                   aria-label={social.label}
                 >
                   <social.icon size={22} />

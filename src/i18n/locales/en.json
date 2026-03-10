@@ -51,11 +51,10 @@
   "techstack": {
     "heading": "Tech Stack &",
     "subheading": "Expertise",
-    "description": "Technologies and tools I work with to build scalable, performant applications",
+    "description": "Core technologies I use to build modern web applications",
     "frontend": "Frontend",
-    "languages": "Languages",
-    "stateAndData": "State & Real-time",
-    "backendAndTools": "Backend & Tools"
+    "state": "State Management",
+    "backend": "Backend"
   },
   "philosophy": {
     "title": "Work Philosophy",

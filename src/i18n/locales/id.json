@@ -51,11 +51,10 @@
   "techstack": {
     "heading": "Tech Stack &",
     "subheading": "Keahlian",
-    "description": "Teknologi dan tools yang saya gunakan untuk membangun aplikasi yang scalable dan performant",
+    "description": "Teknologi inti yang saya gunakan untuk membangun aplikasi web modern",
     "frontend": "Frontend",
-    "languages": "Bahasa Pemrograman",
-    "stateAndData": "State & Real-time",
-    "backendAndTools": "Backend & Tools"
+    "state": "State Management",
+    "backend": "Backend"
   },
   "philosophy": {
     "title": "Filosofi Kerja",

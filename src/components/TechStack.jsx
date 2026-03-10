@@ -50,13 +50,13 @@ export default function TechStack() {
         transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
       >
         <div className="flex flex-col gap-3">
-          <div className="px-4 py-2 rounded-full bg-blue-500/20 border border-blue-400/50 backdrop-blur-sm">
+          <div className="px-4 py-2 rounded-full bg-blue-500/20 border border-blue-400/50">
             <span className="text-xs font-mono text-blue-400">React</span>
           </div>
-          <div className="px-4 py-2 rounded-full bg-purple-500/20 border border-purple-400/50 backdrop-blur-sm">
+          <div className="px-4 py-2 rounded-full bg-purple-500/20 border border-purple-400/50">
             <span className="text-xs font-mono text-purple-400">Node.js</span>
           </div>
-          <div className="px-4 py-2 rounded-full bg-cyan-500/20 border border-cyan-400/50 backdrop-blur-sm">
+          <div className="px-4 py-2 rounded-full bg-cyan-500/20 border border-cyan-400/50">
             <span className="text-xs font-mono text-cyan-400">Go</span>
           </div>
         </div>
@@ -69,13 +69,13 @@ export default function TechStack() {
         transition={{ duration: 6, repeat: Infinity, ease: "easeInOut", delay: 0.3 }}
       >
         <div className="flex flex-col gap-3">
-          <div className="px-4 py-2 rounded-full bg-green-500/20 border border-green-400/50 backdrop-blur-sm">
+          <div className="px-4 py-2 rounded-full bg-green-500/20 border border-green-400/50">
             <span className="text-xs font-mono text-green-400">Redux</span>
           </div>
-          <div className="px-4 py-2 rounded-full bg-pink-500/20 border border-pink-400/50 backdrop-blur-sm">
+          <div className="px-4 py-2 rounded-full bg-pink-500/20 border border-pink-400/50">
             <span className="text-xs font-mono text-pink-400">TypeScript</span>
           </div>
-          <div className="px-4 py-2 rounded-full bg-orange-500/20 border border-orange-400/50 backdrop-blur-sm">
+          <div className="px-4 py-2 rounded-full bg-orange-500/20 border border-orange-400/50">
             <span className="text-xs font-mono text-orange-400">WebSocket</span>
           </div>
         </div>
@@ -98,7 +98,7 @@ export default function TechStack() {
         </motion.div>
 
         <motion.div
-          className="grid md:grid-cols-2 lg:grid-cols-4 gap-6"
+          className="grid md:grid-cols-2 lg:grid-cols-3 gap-8"
           variants={containerVariants}
           initial="hidden"
           whileInView="visible"
